@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222 84% 7%; /* Blu notte intenso: #0B1E4A */
+    --foreground: 210 40% 98%;
+
+    --card: 222 84% 9% / 0.6; /* Sfondo solido per le card, con trasparenza per effetto vetro */
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 84% 9%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Accento ciano liquido: #00FFFF */
+    --primary: 180 100% 50%;
+    --primary-foreground: 222 84% 7%;
+
+    --secondary: 240 4% 12%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 240 4% 12%;
+    --muted-foreground: 240 4% 56%;
+
+    /* Viola fumoso: #6A0DAD */
+    --accent: 275 92% 34%;
+    --accent-foreground: 210 40% 98%;
+
+    /* Rosso cremisi profondo: #B22222 */
+    --destructive: 0 68% 42%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 180 100% 50% / 0.2; /* Ciano liquido con opacità */
+    --input: 222 84% 12%; /* Blu più chiaro per input */
+
+    /* Accento ciano liquido: #00FFFF */
+    --ring: 180 100% 50%;
+    --radius: 0.5rem;
+
+    /* Chart colors */
+    --chart-1: 180 100% 50%; /* Ciano */
+    --chart-2: 0 68% 42%;   /* Rosso */
+    --chart-3: 275 92% 34%; /* Viola */
+    --chart-4: 45 100% 51%; /* Giallo Dorato */
+    --chart-5: 198 60% 74%; /* Blu Ghiaccio */
+
+    /* Sidebar con effetto vetro */
+    --sidebar-background: 222 84% 9% / 0.6;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 180 100% 60%;
+    --sidebar-primary-foreground: 222 84% 7%;
+    --sidebar-accent: 180 100% 50% / 0.1;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 180 100% 50% / 0.2;
+    --sidebar-ring: 180 100% 50%;
+  }
+
+  .dark {
+    --background: 222 84% 7%; /* Blu notte intenso: #0B1E4A */
+    --foreground: 210 40% 98%;
+    --card: 222 84% 9% / 0.6;
+    --card-foreground: 210 40% 98%;
+    --popover: 222 84% 9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 180 100% 50%;
+    --primary-foreground: 222 84% 7%;
+    --secondary: 240 4% 12%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 240 4% 12%;
+    --muted-foreground: 240 4% 56%;
+    --accent: 275 92% 34%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 68% 42%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 180 100% 50% / 0.2;
+    --input: 222 84% 12%;
+    --ring: 180 100% 50%;
+    --chart-1: 180 100% 50%;
+    --chart-2: 0 68% 42%;
+    --chart-3: 275 92% 34%;
+    --chart-4: 45 100% 51%;
+    --chart-5: 198 60% 74%;
+
+    --sidebar-background: 222 84% 9% / 0.6;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 180 100% 60%;
+    --sidebar-primary-foreground: 222 84% 7%;
+    --sidebar-accent: 180 100% 50% / 0.1;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 180 100% 50% / 0.2;
+    --sidebar-ring: 180 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.light {
+  --background: 240 10% 98%;
+  --foreground: 240 10% 3.9%;
+  --card: 0 0% 100%;
+  --card-foreground: 240 10% 3.9%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222.2 84% 4.9%;
+  --primary: 259 94% 61%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 240 5% 96%;
+  --secondary-foreground: 240 5% 9%;
+  --muted: 240 5% 96%;
+  --muted-foreground: 240 4% 46%;
+  --accent: 340 82% 52%;
+  --accent-foreground: 210 40% 98%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 240 6% 90%;
+  --input: 240 6% 90%;
+  --ring: 259 94% 61%;
+
+  --sidebar-background: 240 5% 98%;
+  --sidebar-foreground: 240 10% 3.9%;
+  --sidebar-primary: 259 94% 61%;
+  --sidebar-primary-foreground: 210 40% 98%;
+  --sidebar-accent: 240 5% 90%;
+  --sidebar-accent-foreground: 240 5% 9%;
+  --sidebar-border: 240 6% 85%;
+  --sidebar-ring: 259 94% 61%;
+}
+
+.liquid-glass-text span {
+  color: transparent;
+  background-image: linear-gradient(to bottom, hsl(var(--sidebar-primary-foreground) / 0.9), hsl(var(--sidebar-primary-foreground) / 0.7));
+  -webkit-background-clip: text;
+  background-clip: text;
+  text-shadow: 0 1px 2px hsl(var(--sidebar-primary) / 0.5);
+}

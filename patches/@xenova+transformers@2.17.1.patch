@@ -1,0 +1,14 @@
+diff --git a/node_modules/@xenova/transformers/src/utils/core.js b/node_modules/@xenova/transformers/src/utils/core.js
+index 951631d..298a099 100644
+--- a/node_modules/@xenova/transformers/src/utils/core.js
++++ b/node_modules/@xenova/transformers/src/utils/core.js
+@@ -1026,7 +1026,7 @@
+  * @private
+  */
+ async function read_json(url, options = {}) {
+-    return fetch(url, options).then(x => x.json());
++    return fetch(url, options).then(x => x.json()).catch(() => ({}));
+ }
+ 
+ 
+
